@@ -47,6 +47,8 @@ A ideia é transformar conceitos em produtos úteis: projetar, construir, testar
   </tr>
 </table>
 
+<a id="projetos-em-destaque"></a>
+
 ## ✦ Projetos em destaque
 
 Os cartões abaixo usam imagens mantidas neste próprio repositório. Assim, as prévias não dependem de serviços de estatísticas de terceiros.
